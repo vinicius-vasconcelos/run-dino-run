@@ -8,7 +8,7 @@ Desafie suas habilidades e veja até onde consegue ir enquanto evita ~cactos~ fa
 
 ---
 
-## 🔧 Como Iniciar o Jogo
+## 🔧 Como Iniciar o Jogo (Linux)
 
 ### 1. Pré-requisitos
 
